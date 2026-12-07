@@ -1,0 +1,4 @@
+# Suggested compatibility ranges; original exact versions were not recorded.
+# Keep Connector/Python below 9.x for the existing stored_results() API.
+mysql-connector-python>=8.0.33,<9
+matplotlib>=3.5,<4

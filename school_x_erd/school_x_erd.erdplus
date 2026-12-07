@@ -1,0 +1,700 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "363e5f34-e6ed-4721-af6b-0b6bcf151301",
+        "type": "Table",
+        "position": {
+          "x": 686.1789439526576,
+          "y": -770.3586483482916
+        },
+        "data": {
+          "label": "Student",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+              "name": "student_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "isUnique": false
+            },
+            {
+              "id": "031ee4ac-7eb9-4f72-a980-b9fdbdf78b24",
+              "name": "full_name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "120",
+              "isUnique": false
+            },
+            {
+              "id": "d5e16b26-132c-4776-895e-65ea6fb2214f",
+              "name": "date_of_birth",
+              "type": "DATE",
+              "position": 0,
+              "isUnique": false
+            },
+            {
+              "id": "17d04a75-0bfe-4bc5-a2cf-a29766c4f429",
+              "name": "email",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "150",
+              "isUnique": true
+            },
+            {
+              "id": "ca267927-ad75-417a-a1ea-efa8d0ad31c7",
+              "name": "phone_number",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "20",
+              "isUnique": false
+            },
+            {
+              "id": "88ffd626-595b-4686-8025-efa89e6b3d41",
+              "name": "occupation",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "150"
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 173
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "1900e844-3c45-4edf-bea7-5f3e2cae734e",
+        "type": "Table",
+        "position": {
+          "x": 1033.3636304300858,
+          "y": -167.04438420335214
+        },
+        "data": {
+          "label": "Course",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "ddf56ee2-253b-455a-ae03-7c344c365460",
+              "name": "course_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a3dc311a-22e9-4f33-bfa7-1652ff0e44e9",
+              "name": "course_name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "120",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "5b6fee4e-2e2d-458e-867f-fce43b849d60",
+              "name": "description",
+              "type": "Custom",
+              "position": 0,
+              "size": "Text",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e4ee7c5c-750f-4054-a4fe-86f05addc4e6",
+              "name": "number_of_sessions",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "f0018dd4-7f17-4a54-8eee-e0b3d5bfe7d7",
+              "name": "standard_fee",
+              "type": "NUMERIC(p s)",
+              "position": 0,
+              "size": "12, 2 ",
+              "isPrimaryKey": false
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 149
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "6162d79a-44f5-4207-b84a-e63ee58cf84c",
+        "type": "Table",
+        "position": {
+          "x": 284.66178768148734,
+          "y": -173.22528965055744
+        },
+        "data": {
+          "label": "Instructor",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "9158f587-f7fd-4fd3-adfd-5b1dfa19439d",
+              "name": "instructor_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "isUnique": false
+            },
+            {
+              "id": "0638d744-3afb-4b29-a233-fc21639e303f",
+              "name": "full_name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "120",
+              "isPrimaryKey": false,
+              "isUnique": false
+            },
+            {
+              "id": "4a9372dd-4c33-4fd5-9add-20c3e8936b0a",
+              "name": "email",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "150",
+              "isPrimaryKey": false,
+              "isUnique": true
+            },
+            {
+              "id": "75a18157-3c37-4184-9514-1d36e121476e",
+              "name": "specialization",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "120",
+              "isPrimaryKey": false,
+              "isUnique": false
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 124
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+        "type": "Table",
+        "position": {
+          "x": 684.855418019647,
+          "y": -265.58104559469837
+        },
+        "data": {
+          "label": "Class",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "7d7530ee-8a0e-4268-99ed-1af950657bf2",
+              "name": "class_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a3ec95a5-b03e-4c70-8839-2e143431a31c",
+              "name": "class_name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "100",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "43eb60c9-1c40-44a8-8c03-b1d6cdc854e6",
+              "name": "delivery_mode",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "10",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "f7e185f2-56bb-42fa-8f23-b72f1d05982a",
+              "name": "classroom",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "100",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "a66d4817-79ea-4f53-ad03-97a73968ba27",
+              "name": "start_date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "feccd245-d724-409b-8c78-ebb5630a4217",
+              "name": "end_date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "fbe35be5-8b24-4bf0-8255-06a2fc9d7615",
+              "name": "max_capacity",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "fk_b01742fe-2ecd-45a6-bf5d-4d4580841bcb",
+              "name": "fk_Instructor",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "db7db9a3-1b5b-4b8a-b840-c0532ddfe055",
+                "sourceTableId": "6162d79a-44f5-4207-b84a-e63ee58cf84c",
+                "columns": [
+                  {
+                    "id": "fk_9158f587-f7fd-4fd3-adfd-5b1dfa19439d",
+                    "name": "instructor_id",
+                    "type": "INT"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fk_bd6cd520-0bdd-4deb-873a-b70e358a00b8",
+              "name": "fk_Course",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "d839c302-45e3-4f62-9ba6-66d24c6de702",
+                "sourceTableId": "1900e844-3c45-4edf-bea7-5f3e2cae734e",
+                "columns": [
+                  {
+                    "id": "fk_ddf56ee2-253b-455a-ae03-7c344c365460",
+                    "name": "course_id",
+                    "type": "INT"
+                  }
+                ]
+              }
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 248
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "068a5964-c809-4423-ab8b-9157e1c875e0",
+        "type": "Table",
+        "position": {
+          "x": 685.4172724580893,
+          "y": -538.8669985723509
+        },
+        "data": {
+          "label": "Enrollment",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "05af67c0-e4a5-4cc6-b713-f10ac5e08c62",
+              "name": "registration_date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fcfe02f1-63be-4a60-8803-1bbd86699031",
+              "name": "tuition_fee",
+              "type": "NUMERIC(p s)",
+              "position": 0,
+              "size": "12,2",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e7805c37-d146-48c7-929d-4733f9a51727",
+              "name": "payment_status",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "20",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fk_3a416a27-ddba-4f91-a402-c8ecfbff7616",
+              "name": "fk_Student",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "ecf3cb00-379c-40aa-81ff-9f37e89fdd4d",
+                "sourceTableId": "363e5f34-e6ed-4721-af6b-0b6bcf151301",
+                "columns": [
+                  {
+                    "id": "fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                    "name": "student_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "fk_7a250ca9-9ef5-4998-a00f-31b20aa9cd4f",
+              "name": "fk_Class",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "8fc7aa5a-f46c-43cb-a9f5-d65f00ad718c",
+                "sourceTableId": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+                "columns": [
+                  {
+                    "id": "fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                    "name": "class_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 149
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "072f29a6-7fd0-4700-bbb7-c5a6f28c883f",
+        "type": "Table",
+        "position": {
+          "x": 277.9746434727447,
+          "y": -632.0654743317455
+        },
+        "data": {
+          "label": "Payment",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "01672257-4ba2-4980-a13d-d7357c000546",
+              "name": "transaction_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5ed59e01-696d-4f9c-bcce-90236b41702c",
+              "name": "amount",
+              "type": "NUMERIC(p s)",
+              "position": 0,
+              "size": "12,2",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "953ae6a9-0004-43bc-8ec5-9cdc9579fa81",
+              "name": "payment_date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d0fc8a85-ee36-415c-8a8a-dd49df004385",
+              "name": "payment_method",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "20",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fk_5746debd-8318-42a2-816c-b1d4fd34ea1a",
+              "name": "fk_Enrollment",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "28021f42-9472-4d1c-8f92-152a476d1fb6",
+                "sourceTableId": "068a5964-c809-4423-ab8b-9157e1c875e0",
+                "columns": [
+                  {
+                    "id": "fk_fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                    "name": "student_id",
+                    "type": "INT"
+                  },
+                  {
+                    "id": "fk_fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                    "name": "class_id",
+                    "type": "INT"
+                  }
+                ]
+              }
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 165
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "e053d7e1-a5a5-4a4e-a10f-90369608aa2c",
+        "type": "Table",
+        "position": {
+          "x": 1083.8991094039034,
+          "y": -535.6961597816753
+        },
+        "data": {
+          "label": "Grade",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "0e089595-7ced-45d8-a0ab-a293c219a7c1",
+              "name": "score",
+              "type": "NUMERIC(p s)",
+              "position": 0,
+              "size": "5,2",
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ab440340-48a1-422c-9c42-234de18e65dc",
+              "name": "classification",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "30",
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "10557ffb-7bf1-4f65-bea9-8fd481da5aa7",
+              "name": "remarks",
+              "type": "Custom",
+              "position": 0,
+              "size": "Text",
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fk_bdb6f545-114e-4c28-aec4-cb925bb92ad1",
+              "name": "fk_Enrollment",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "2fd0ac1e-8ea5-45a6-a4ac-0c5ba77eb236",
+                "sourceTableId": "068a5964-c809-4423-ab8b-9157e1c875e0",
+                "columns": [
+                  {
+                    "id": "fk_fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                    "name": "student_id",
+                    "type": "INT"
+                  },
+                  {
+                    "id": "fk_fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                    "name": "class_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false,
+              "isPrimaryKey": true
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 141
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "6162d79a-44f5-4207-b84a-e63ee58cf84c->dc06c62e-38ae-47c4-b3cc-deecb31c69f1_db7db9a3-1b5b-4b8a-b840-c0532ddfe055",
+        "type": "Relational",
+        "source": "6162d79a-44f5-4207-b84a-e63ee58cf84c",
+        "targetHandle": "foreign-key-handle-db7db9a3-1b5b-4b8a-b840-c0532ddfe055",
+        "target": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "db7db9a3-1b5b-4b8a-b840-c0532ddfe055",
+            "sourceTableId": "6162d79a-44f5-4207-b84a-e63ee58cf84c",
+            "columns": [
+              {
+                "id": "fk_9158f587-f7fd-4fd3-adfd-5b1dfa19439d",
+                "name": "instructor_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "1900e844-3c45-4edf-bea7-5f3e2cae734e->dc06c62e-38ae-47c4-b3cc-deecb31c69f1_d839c302-45e3-4f62-9ba6-66d24c6de702",
+        "type": "Relational",
+        "source": "1900e844-3c45-4edf-bea7-5f3e2cae734e",
+        "targetHandle": "foreign-key-handle-d839c302-45e3-4f62-9ba6-66d24c6de702",
+        "target": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "d839c302-45e3-4f62-9ba6-66d24c6de702",
+            "sourceTableId": "1900e844-3c45-4edf-bea7-5f3e2cae734e",
+            "columns": [
+              {
+                "id": "fk_ddf56ee2-253b-455a-ae03-7c344c365460",
+                "name": "course_id",
+                "type": "INT"
+              }
+            ]
+          }
+        },
+        "selected": false
+      },
+      {
+        "id": "363e5f34-e6ed-4721-af6b-0b6bcf151301->068a5964-c809-4423-ab8b-9157e1c875e0_ecf3cb00-379c-40aa-81ff-9f37e89fdd4d",
+        "type": "Relational",
+        "source": "363e5f34-e6ed-4721-af6b-0b6bcf151301",
+        "targetHandle": "foreign-key-handle-ecf3cb00-379c-40aa-81ff-9f37e89fdd4d",
+        "target": "068a5964-c809-4423-ab8b-9157e1c875e0",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "ecf3cb00-379c-40aa-81ff-9f37e89fdd4d",
+            "sourceTableId": "363e5f34-e6ed-4721-af6b-0b6bcf151301",
+            "columns": [
+              {
+                "id": "fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                "name": "student_id",
+                "type": "INT"
+              }
+            ]
+          }
+        },
+        "selected": false
+      },
+      {
+        "id": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1->068a5964-c809-4423-ab8b-9157e1c875e0_8fc7aa5a-f46c-43cb-a9f5-d65f00ad718c",
+        "type": "Relational",
+        "source": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+        "targetHandle": "foreign-key-handle-8fc7aa5a-f46c-43cb-a9f5-d65f00ad718c",
+        "target": "068a5964-c809-4423-ab8b-9157e1c875e0",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "8fc7aa5a-f46c-43cb-a9f5-d65f00ad718c",
+            "sourceTableId": "dc06c62e-38ae-47c4-b3cc-deecb31c69f1",
+            "columns": [
+              {
+                "id": "fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                "name": "class_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "068a5964-c809-4423-ab8b-9157e1c875e0->e053d7e1-a5a5-4a4e-a10f-90369608aa2c_2fd0ac1e-8ea5-45a6-a4ac-0c5ba77eb236",
+        "type": "Relational",
+        "source": "068a5964-c809-4423-ab8b-9157e1c875e0",
+        "targetHandle": "foreign-key-handle-2fd0ac1e-8ea5-45a6-a4ac-0c5ba77eb236",
+        "target": "e053d7e1-a5a5-4a4e-a10f-90369608aa2c",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "2fd0ac1e-8ea5-45a6-a4ac-0c5ba77eb236",
+            "sourceTableId": "068a5964-c809-4423-ab8b-9157e1c875e0",
+            "columns": [
+              {
+                "id": "fk_fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                "name": "student_id",
+                "type": "INT"
+              },
+              {
+                "id": "fk_fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                "name": "class_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "068a5964-c809-4423-ab8b-9157e1c875e0->072f29a6-7fd0-4700-bbb7-c5a6f28c883f_28021f42-9472-4d1c-8f92-152a476d1fb6",
+        "type": "Relational",
+        "source": "068a5964-c809-4423-ab8b-9157e1c875e0",
+        "targetHandle": "foreign-key-handle-28021f42-9472-4d1c-8f92-152a476d1fb6",
+        "target": "072f29a6-7fd0-4700-bbb7-c5a6f28c883f",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "28021f42-9472-4d1c-8f92-152a476d1fb6",
+            "sourceTableId": "068a5964-c809-4423-ab8b-9157e1c875e0",
+            "columns": [
+              {
+                "id": "fk_fk_cc6982d0-f08f-4034-ad0b-b96d2dcb4993",
+                "name": "student_id",
+                "type": "INT"
+              },
+              {
+                "id": "fk_fk_7d7530ee-8a0e-4268-99ed-1af950657bf2",
+                "name": "class_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 186.13318686270463,
+      "y": 482.8806703628288,
+      "zoom": 0.5466932863479076
+    }
+  },
+  "name": "Final",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 377497
+  },
+  "id": 742004,
+  "updatedAtTimestamp": 1795036604
+}
